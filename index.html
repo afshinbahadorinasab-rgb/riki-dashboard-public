@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#09111f">
+<title>ریکی | پایانه هوشمند بازار سرمایه</title>
+<style>
+:root{color-scheme:dark;--bg:#09111f;--surface:#101b2c;--surface2:#142238;--line:#263a54;--text:#edf4ff;--muted:#91a4bd;--teal:#5eead4;--blue:#80aaff;--green:#4ade80;--red:#fb7185;--amber:#fbbf24}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% -15%,#193654 0,transparent 42%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.7}.app{max-width:1500px;margin:auto;padding:18px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:16px}.brand{display:flex;align-items:center;gap:12px}.logo{width:45px;height:45px;border-radius:15px;background:linear-gradient(145deg,var(--teal),var(--blue));display:grid;place-items:center;color:#071321;font-weight:900;font-size:23px}.brand h1{font-size:19px;margin:0}.brand p{margin:0;color:var(--muted);font-size:11px}.top-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.pill{border:1px solid var(--line);background:#101b2c;color:var(--muted);border-radius:30px;padding:6px 11px;font-size:11px}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--amber);margin-left:7px}.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px}.sidebar{background:rgba(16,27,44,.9);border:1px solid var(--line);border-radius:18px;padding:12px;height:max-content;position:sticky;top:12px}.nav-title{color:#71849e;font-size:10px;padding:8px 10px 4px}.nav a{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;color:#b9c8da;text-decoration:none;font-size:12px;margin:2px 0}.nav a:hover,.nav a.active{background:#1b3049;color:var(--teal)}.nav .ico{width:20px;text-align:center;font-size:15px}.side-note{margin-top:12px;border-top:1px solid var(--line);padding:12px 8px 4px;color:var(--muted);font-size:10px}.main{min-width:0}.hero{background:linear-gradient(115deg,#162d46,#142238 55%,#172b42);border:1px solid #2b4562;border-radius:20px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px}.hero h2{margin:0 0 4px;font-size:20px}.hero p{margin:0;color:#a9bad0;font-size:12px}.hero-tag{border:1px solid #3b5b79;background:#102237;border-radius:12px;padding:8px 12px;color:var(--teal);font-size:11px;white-space:nowrap}.section{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:22px 0 10px}.section h3{margin:0;font-size:15px}.section small{color:var(--muted);font-size:11px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:12px 0}.card,.panel{background:linear-gradient(155deg,#142238,#101a2a);border:1px solid var(--line);border-radius:16px;min-width:0}.card{padding:14px}.metric-label{color:var(--muted);font-size:11px}.metric{font-size:21px;font-weight:800;margin:6px 0 0}.sub{color:var(--muted);font-size:10px}.panel{padding:15px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.panel-head strong{font-size:13px}.muted{color:var(--muted)}.two{display:grid;grid-template-columns:1.4fr 1fr;gap:12px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}.watch{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.stock{background:#101d30;border:1px solid var(--line);border-radius:14px;padding:13px}.stockhead{display:flex;justify-content:space-between;align-items:center}.symbol{font-weight:800;font-size:15px}.name{color:var(--muted);font-size:10px}.price{font-size:19px;font-weight:800;margin:10px 0 0}.change{font-size:11px;font-weight:700}.positive{color:var(--green)}.negative{color:var(--red)}.neutral{color:var(--muted)}.minirow{display:flex;justify-content:space-between;gap:7px;border-top:1px solid #24344a;margin-top:9px;padding-top:8px;font-size:10px;color:var(--muted)}.minirow b{color:var(--text);font-weight:600}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.btn{border:1px solid #36516f;background:#1a304a;color:var(--text);border-radius:10px;padding:8px 12px;cursor:pointer;font:inherit;font-size:11px}.btn.primary{background:linear-gradient(120deg,var(--teal),var(--blue));color:#071321;border:0;font-weight:800}input[type=file]{display:none}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:650px;font-size:11px}th,td{text-align:right;padding:11px 12px;border-bottom:1px solid #24344a;white-space:nowrap}th{color:var(--muted);font-weight:500;background:#142238}tr:last-child td{border-bottom:0}.empty{padding:22px 14px;text-align:center;color:var(--muted);font-size:11px}.empty strong{display:block;color:var(--text);font-size:13px;margin-bottom:4px}.notice{padding:12px 14px;border:1px solid #66552b;background:#2a2519;color:#f5d98b;border-radius:12px;font-size:11px;margin-top:12px}.quality{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.quality span{font-size:10px;padding:5px 8px;border-radius:8px;background:#1b2b40;color:#afc2d9}.quality .warn{background:#352c19;color:#f4d27a}.module{scroll-margin-top:15px}.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.module-tile{background:#111e31;border:1px solid var(--line);border-radius:13px;padding:13px}.module-tile .glyph{font-size:18px}.module-tile strong{display:block;font-size:12px;margin:4px 0}.module-tile p{margin:0;color:var(--muted);font-size:10px}.statusline{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #24344a;padding:8px 0;font-size:11px}.statusline:last-child{border:0}.statusline span{color:var(--muted)}.footer{text-align:center;color:#71839b;font-size:10px;padding:24px 8px 8px}.hidden{display:none!important}
+@media(max-width:1050px){.watch{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:190px minmax(0,1fr)}}
+@media(max-width:760px){.app{padding:11px}.layout{display:block}.sidebar{position:static;margin-bottom:12px;padding:7px;overflow:auto}.nav{display:flex;gap:4px;min-width:max-content}.nav-title,.side-note{display:none}.nav a{padding:8px 10px}.nav a span:last-child{white-space:nowrap}.hero{align-items:flex-start;flex-direction:column;padding:16px}.hero h2{font-size:17px}.two{grid-template-columns:1fr}.three,.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.top{align-items:flex-start}.brand h1{font-size:16px}}
+@media(max-width:440px){.grid{gap:7px}.card{padding:10px}.metric{font-size:17px}.watch{gap:7px}.stock{padding:10px}.price{font-size:16px}.three,.module-grid{grid-template-columns:1fr}.top-actions{justify-content:flex-end}.top-actions .pill:last-child{display:none}}
+</style>
+</head>
+<body><div class="app">
+<header class="top"><div class="brand"><div class="logo">ر</div><div><h1>ریکی | پایانه هوشمند بازار سرمایه</h1><p>تحلیل داده‌محور · پایش بازار · مدیریت ریسک</p></div></div><div class="top-actions"><span class="pill"><i class="dot"></i><span id="status">در انتظار داده</span></span><span class="pill" id="clock">—</span></div></header>
+<div class="layout">
+<aside class="sidebar"><div class="nav-title">فضای کاری</div><nav class="nav">
+<a class="active" href="#overview"><span class="ico">◫</span><span>نمای بازار</span></a>
+<a href="#watchlist"><span class="ico">◉</span><span>دیده‌بان نمادها</span></a>
+<a href="#technical"><span class="ico">⌁</span><span>تحلیل تکنیکال</span></a>
+<a href="#money"><span class="ico">⇄</span><span>جریان پول</span></a>
+<a href="#fundamental"><span class="ico">▤</span><span>بنیادی و کدال</span></a>
+<a href="#screener"><span class="ico">⌕</span><span>غربالگر بازار</span></a>
+<a href="#alerts"><span class="ico">♧</span><span>هشدارها و اخبار</span></a>
+<a href="#portfolio"><span class="ico">▣</span><span>پرتفوی و ریسک</span></a>
+<a href="#backtest"><span class="ico">◷</span><span>بک‌تست</span></a>
+<a href="#health"><span class="ico">⬡</span><span>سلامت سیستم</span></a>
+</nav><div class="side-note">نسخه توسعه‌ای · اطلاعات فقط با منبع معتبر نمایش داده می‌شوند.</div></aside>
+<main class="main">
+<section class="hero module" id="overview"><div><h2>مرکز فرمان بازار سرمایه</h2><p>نمای یکپارچه بازار، دیده‌بان، جریان پول و کیفیت داده‌ها</p></div><div class="hero-tag">Riki Intelligence · نسخه توسعه‌ای</div></section>
+<div class="section"><h3>نمای سریع بازار</h3><small>شاخص‌های بازار تا زمان اتصال منبع معتبر خالی می‌مانند</small></div>
+<div class="grid">
+<div class="card"><div class="metric-label">شاخص کل</div><div class="metric">—</div><div class="sub">در انتظار خوراک شاخص</div></div>
+<div class="card"><div class="metric-label">شاخص هم‌وزن</div><div class="metric">—</div><div class="sub">در انتظار خوراک شاخص</div></div>
+<div class="card"><div class="metric-label">ارزش معاملات بازار</div><div class="metric">—</div><div class="sub">داده تجمیعی بازار موجود نیست</div></div>
+<div class="card"><div class="metric-label">خالص پول حقیقی بازار</div><div class="metric">—</div><div class="sub">نیازمند داده کل بازار</div></div>
+</div>
+<div class="two">
+<section class="panel"><div class="panel-head"><strong>نقشه وضعیت بازار و صنایع</strong><span class="pill">در انتظار داده</span></div><div class="empty"><strong>هنوز داده معتبر کل بازار متصل نشده است</strong>پس از اتصال خوراک شاخص‌ها و صنایع، نقشه حرارتی و عملکرد گروه‌ها اینجا نمایش داده می‌شود.</div></section>
+<section class="panel"><div class="panel-head"><strong>سلامت منابع داده</strong><span class="pill">وضعیت فعلی</span></div><div class="statusline"><b>FundAI API</b><span>دریافت چهار نماد آزمایش شده</span></div><div class="statusline"><b>TSETMC مستقیم</b><span>محدودیت اتصال runner</span></div><div class="statusline"><b>تاریخچه تعدیل‌شده</b><span>نیازمند تأیید کیفیت</span></div><div class="statusline"><b>کدال</b><span>اتصال در برنامه توسعه</span></div></section>
+</div>
+<div class="section module" id="watchlist"><h3>دیده‌بان نمادها</h3><div class="toolbar"><label class="btn primary" for="file">بارگذاری snapshot بازار</label><input id="file" type="file" accept=".json,.csv,application/json,text/csv"><button class="btn" id="clear">پاک‌کردن نمایش</button></div></div>
+<div class="grid">
+<div class="card"><div class="metric-label">نمادهای دریافت‌شده</div><div class="metric" id="count">۰ از ۴</div><div class="sub">فملی · فولاد · وبملت · تاپیکو</div></div>
+<div class="card"><div class="metric-label">تازگی داده</div><div class="metric" id="fresh">نامشخص</div><div class="sub">فقط با تأیید صریح منبع</div></div>
+<div class="card"><div class="metric-label">آخرین زمان ثبت‌شده</div><div class="metric" id="updated">—</div><div class="sub">زمان مندرج در snapshot</div></div>
+<div class="card"><div class="metric-label">وضعیت پیشنهاد معاملاتی</div><div class="metric" id="signal">غیرفعال</div><div class="sub">تا تکمیل داده و آزمون، سیگنال صادر نمی‌شود</div></div>
+</div>
+<div id="watch" class="watch"><div class="panel empty" style="grid-column:1/-1"><strong>فایلی بارگذاری نشده است</strong>snapshot خصوصی دریافت‌شده از GitHub Actions را از دستگاه خود انتخاب کنید.</div></div>
+<div class="section"><h3>جزئیات دیده‌بان و کیفیت داده</h3><small id="source">منبع: ثبت نشده</small></div>
+<div class="panel tablewrap"><table><thead><tr><th>نماد</th><th>آخرین قیمت (ریال)</th><th>تغییر روز</th><th>خالص پول حقیقی</th><th>قدرت خریدار</th><th>وضعیت تحلیل</th></tr></thead><tbody id="rows"><tr><td colspan="6" class="empty">برای نمایش اطلاعات، snapshot را بارگذاری کنید.</td></tr></tbody></table></div>
+<section class="module" id="technical"><div class="section"><h3>تحلیل تکنیکال</h3><small>RSI · EMA · MACD</small></div><div class="panel empty"><strong>محاسبات تکنیکال هنوز فعال نیستند</strong>برای محاسبه معتبر، تاریخچه روزانه کافی و کنترل‌شده لازم است؛ snapshot یک‌روزه کافی نیست.</div></section>
+<section class="module" id="money"><div class="section"><h3>جریان پول و سفارش‌ها</h3></div><div class="panel empty"><strong>نمای جریان پول نمادها پس از اعتبارسنجی فعال می‌شود</strong>داده لحظه‌ای سفارش‌ها باید همراه زمان مشاهده و منبع مشخص نمایش داده شود.</div></section>
+<section class="module" id="fundamental"><div class="section"><h3>تحلیل بنیادی و کدال</h3></div><div class="module-grid"><div class="module-tile"><span class="glyph">▤</span><strong>صورت‌های مالی</strong><p>در انتظار اتصال و دریافت دوره‌های گزارشگری</p></div><div class="module-tile"><span class="glyph">٪</span><strong>سودآوری و حاشیه‌ها</strong><p>EPS، حاشیه سود و روند درآمد</p></div><div class="module-tile"><span class="glyph">⚖</span><strong>ارزش‌گذاری و بدهی</strong><p>P/E، مقایسه صنعت و ریسک ترازنامه</p></div></div></section>
+<section class="module" id="screener"><div class="section"><h3>غربالگر کل بازار</h3></div><div class="panel empty"><strong>غربالگری گسترده هنوز فعال نشده است</strong>پس از تکمیل universe و پوشش تاریخچه، فیلترهای روند، نقدشوندگی، جریان پول و بنیادی فعال می‌شوند.</div></section>
+<section class="module" id="alerts"><div class="section"><h3>هشدارها و اخبار</h3></div><div class="panel empty"><strong>هشداری ثبت نشده است</strong>هشدارها فقط پس از تعریف شرط و اتصال منبع معتبر ایجاد می‌شوند؛ خبر بدون منبع نمایش داده نمی‌شود.</div></section>
+<section class="module" id="portfolio"><div class="section"><h3>پرتفوی و مدیریت ریسک</h3></div><div class="panel empty"><strong>هنوز پرتفویی ثبت نشده است</strong>این بخش برای ثبت دستی دارایی، بهای تمام‌شده، وزن موقعیت و بودجه ریسک آماده شده؛ اتصال کارگزاری یا سفارش‌گذاری فعال نیست.</div></section>
+<section class="module" id="backtest"><div class="section"><h3>بک‌تست و عملکرد استراتژی</h3></div><div class="panel empty"><strong>استراتژی هنوز اعتبارسنجی نشده است</strong>امتیازها و آستانه‌های اولیه تا انجام بک‌تست و آزمون خارج از نمونه، استراتژی تأییدشده محسوب نمی‌شوند.</div></section>
+<section class="module" id="health"><div class="section"><h3>کنترل کیفیت و سلامت سیستم</h3></div><div class="panel" style="padding:14px"><div class="quality" id="checks"><span class="warn">در انتظار فایل داده</span><span>تاریخچه کافی: تأیید نشده</span><span>سیگنال خرید: غیرفعال</span></div><div id="warning" class="notice">داشبورد در این نسخه فایل انتخابی را در مرورگر محلی می‌خواند؛ داده‌ای به سرور ارسال نمی‌شود. برای دریافت خودکار و تحلیل پیوسته، باید مسیر امن تحویل داده به داشبورد تکمیل شود.</div></div></section>
+<footer class="footer">ریکی · پایانه تحلیلی داده‌محور · نمایش داده ناقص یا تأییدنشده به‌عنوان سیگنال معاملاتی ممنوع است.</footer>
+</main></div></div>
+<script>
+const $=id=>document.getElementById(id);
+const fmt=n=>Number.isFinite(Number(n))?new Intl.NumberFormat('fa-IR',{maximumFractionDigits:2}).format(Number(n)):'—';
+const toman=n=>Number.isFinite(Number(n))?fmt(Number(n)/10)+' تومان':'—';
+const num=v=>v===null||v===undefined||v===''?NaN:Number(String(v).replace(/,/g,''));
+function render(rows,meta={},provider='فایل بارگذاری‌شده'){
+ const found=rows.map(x=>x.symbol||x.name).filter(Boolean),unique=new Set(found);
+ $('count').textContent=fmt(unique.size)+' از ۴';$('source').textContent='منبع: '+provider;
+ const fresh=meta.stale===false;$('fresh').textContent=fresh?'تأییدشده':'نامشخص';$('fresh').style.color=fresh?'var(--green)':'var(--amber)';
+ $('updated').textContent=meta.updated_at?new Date(meta.updated_at).toLocaleString('fa-IR'):'ثبت نشده';
+ $('signal').textContent='خرید پیشنهاد نمی‌شود';$('signal').style.color='var(--amber)';$('status').textContent='فایل بارگذاری شد';
+ $('watch').innerHTML='';$('rows').innerHTML='';
+ if(!rows.length){$('watch').innerHTML='<div class="panel empty" style="grid-column:1/-1">ردیف قابل نمایش پیدا نشد.</div>';return}
+ rows.forEach(r=>{
+  const sym=r.symbol||r.name||'—',price=num(r.last_price_rial??r.close_price_rial??r.close),chg=num(r.close_change_pct??r.change_pct??r.change),flow=num(r.individual_net_flow_rial),power=num(r.individual_buyer_power);
+  const el=document.createElement('article');el.className='stock';
+  el.innerHTML='<div class="stockhead"><div><div class="symbol"></div><div class="name">بازار ایران</div></div><span class="pill">دیده‌بان</span></div><div class="price"></div><div class="change"></div><div class="minirow"><span>خالص پول حقیقی</span><b></b></div><div class="minirow"><span>قدرت خریدار</span><b></b></div>';
+  el.querySelector('.symbol').textContent=sym;el.querySelector('.price').textContent=fmt(price)+' ریال';
+  const c=el.querySelector('.change');c.textContent=Number.isFinite(chg)?(chg>0?'+':'')+fmt(chg)+'٪':'تغییر روز: —';c.className='change '+(chg>0?'positive':chg<0?'negative':'neutral');
+  el.querySelectorAll('.minirow b')[0].textContent=toman(flow);el.querySelectorAll('.minirow b')[1].textContent=Number.isFinite(power)?fmt(power):'—';$('watch').appendChild(el);
+  const tr=document.createElement('tr');[sym,fmt(price),fmt(chg),toman(flow),fmt(power),'تکنیکال: محاسبه نشده'].forEach(v=>{const td=document.createElement('td');td.textContent=v;tr.appendChild(td)});$('rows').appendChild(tr);
+ });
+ const checks=[['چهار نماد کامل',unique.size===4],['تازگی صریح',fresh],['قیمت معتبر',rows.every(r=>Number.isFinite(num(r.last_price_rial??r.close_price_rial??r.close)))],['تاریخچه کافی',false]];
+ $('checks').innerHTML='';checks.forEach(([label,ok])=>{const s=document.createElement('span');s.className=ok?'':'warn';s.textContent=(ok?'✓ ':'! ')+label;$('checks').appendChild(s)});
+ $('warning').textContent=fresh?'پرچم تازگی داده در منبع صریحاً تأیید شده است؛ برای تحلیل تکنیکال همچنان تاریخچه تعدیل‌شده و آزمون‌شده لازم است.':'داده بارگذاری شد، اما منبع پرچم stale=false را صریحاً اعلام نکرده است. تازگی تأیید نشده و هیچ سیگنال خریدی صادر نمی‌شود. RSI و EMA و MACD از snapshot تکی قابل محاسبه معتبر نیستند.';
+}
+function parseCSV(t){const lines=t.replace(/^\uFEFF/,'').trim().split(/\r?\n/);if(lines.length<2)return[];const h=lines[0].split(',').map(x=>x.trim());return lines.slice(1).map(line=>{const v=line.split(',');return Object.fromEntries(h.map((k,i)=>[k,(v[i]||'').trim()]))})}
+$('file').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const t=await f.text();if(f.name.toLowerCase().endsWith('.csv'))render(parseCSV(t),{},f.name);else{const j=JSON.parse(t);render(j.response?.data||j.data||j.rows||[],j.response?.meta||j.meta||{},j.provider||j.source||'FundAI / JSON')}}catch(err){$('warning').textContent='خواندن فایل ناموفق بود: '+err.message;$('status').textContent='خطا در فایل'}});
+$('clear').addEventListener('click',()=>location.reload());
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav a').forEach(x=>x.classList.remove('active'));a.classList.add('active')}));
+function clock(){$('clock').textContent=new Date().toLocaleString('fa-IR',{dateStyle:'short',timeStyle:'short'})}clock();setInterval(clock,30000);
+</script>
+</body></html>
