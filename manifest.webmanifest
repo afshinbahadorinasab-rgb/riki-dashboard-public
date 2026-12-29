@@ -1,0 +1,21 @@
+{
+  "name": "ریکی | پایانه هوشمند بازار سرمایه",
+  "short_name": "ریکی",
+  "description": "داشبورد فارسی پایش و تحلیل بازار سرمایه",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#09111f",
+  "theme_color": "#09111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
