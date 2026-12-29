@@ -6,6 +6,9 @@ on:
       - 'index.html'
       - '.github/workflows/pages.yml'
       - 'README.md'
+      - 'manifest.webmanifest'
+      - 'icon.svg'
+      - 'service-worker.js'
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,6 +28,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
